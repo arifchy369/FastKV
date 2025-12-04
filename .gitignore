@@ -1,0 +1,25 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Distribution / packaging
+dist/
+fastkv.egg-info/
+build/
+
+# Virtual environments
+venv/
+env/
+ENV/
+
+# IDEs / editors
+.idea/
+.vscode/
+
+# Logs and temporary files
+*.log
+*.tmp
+
+# MacOS
+.DS_Store
